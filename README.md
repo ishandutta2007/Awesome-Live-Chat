@@ -28,6 +28,7 @@ Below is a **curated, SEO-optimized list** of notable customer communication pla
 | **[LiveAgent](https://www.liveagent.com/)** | All-in-one help desk with live chat, ticketing, call center, and social media. | ~$5 Million | Tiered per-seat | 7-day ticket history, 1 chat button |
 | **[Chatra](https://chatra.com/)** | Simple, affordable live chat with multichannel and chatbot options. | ~$5 Million | Free, Essential, Pro | 1 agent, basic live chat |
 | **[HelpCrunch](https://helpcrunch.com/)** | Combined live chat, email marketing, and knowledge base platform for growing businesses. | ~$5 Million | Agent-based + usage | No free tier, 14-day free trial |
+| **[QuatroChat](https://quatrochat.com)** | Live chat and shared team inbox for websites and online shops, with optional AI replies from the site content and product search from a Google Shopping feed. EU hosting, GDPR and DPA. | Independent | Live chat free; AI replies €19/month net for 1,000 | Free live chat and team inbox; 100 free AI replies |
 
 ## 🔓 Open-Source Software 🛠️
 
